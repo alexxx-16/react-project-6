@@ -12,5 +12,5 @@ const pool = new pg.Pool({
 
 export const query = (text, params) => {
   console.log("Executing query: ", text);
-  pool.query(text, params);
+  return pool.query(text, params);
 };

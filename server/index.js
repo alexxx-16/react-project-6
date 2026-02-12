@@ -14,7 +14,7 @@ app.use(
 app.use(express.json());
 
 app.get("/api/notes", async (req, res) => {
-  const result = await query("SELECT * FROM notes ORDER BY created_at DESC ");
+  const result = await query("SELECT * FROM notes");
   res.json(result.rows);
 });
 
